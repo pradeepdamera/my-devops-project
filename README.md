@@ -1,2 +1,1 @@
-# My DevOps Project
-DevOps training project with automation scripts
+# updated README from docker branch
