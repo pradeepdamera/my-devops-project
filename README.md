@@ -1,2 +1,1 @@
-# My DevOps Project
-DevOps training project with automation scripts
+Updated README from develop branch
